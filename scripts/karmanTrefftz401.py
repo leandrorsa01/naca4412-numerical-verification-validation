@@ -17,8 +17,8 @@ grid = np.loadtxt(outputs_pth / 'tec_kt_401.dat', skiprows=3)
 x = grid[:,0]
 y = grid[:,1]
 
-fig = plt.figure()
-plt.plot(x, y, 'o-', markersize=1, linewidth=0.1, label='Karman-Trefftz, 400 panels')
+fig = plt.figure(figsize=(16, 4))
+plt.plot(x, y, '-', markersize=1, linewidth=0.5, label='Karman-Trefftz, 400 panels')
 plt.axis('equal')
 plt.xlabel('x/c (%)')
 plt.ylabel('y/c (%)')
