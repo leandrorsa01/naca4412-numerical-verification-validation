@@ -1,4 +1,4 @@
-import shutil as cm
+import shutil
 import numpy as np
 import matplotlib.pyplot as plt
 import subprocess
@@ -17,7 +17,7 @@ CD = int(inputs[2])
 panels = int(inputs[3])
 file_name = inputs[4]
 
-cm.copy(inputs_pth / 'grid_naca4.in', outputs_pth / 'grid_naca4.in')
+shutil.copy(inputs_pth / 'grid_naca4.in', outputs_pth / 'grid_naca4.in')
 try:
     subprocess.run([str(bin_pth / 'grid_naca4.exe')], cwd=outputs_pth, check=True)
 finally:
