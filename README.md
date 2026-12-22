@@ -29,7 +29,7 @@ solution verification and validation against wind-tunnel data.
 
 
 ## Status
-- [ ] Code verification
+- [X] Code verification
 - [ ] Solution verification
 - [ ] Validation
 - [ ] Presentation
