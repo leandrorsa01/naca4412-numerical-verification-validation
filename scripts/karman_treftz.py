@@ -29,7 +29,7 @@ for nbp, file_name in zip(nbp_list, file_name_list):
     y = grid[:,1]
 
     fig = plt.figure(figsize=(16, 4))
-    plt.plot(x, y, '-', markersize=1, linewidth=0.5, label=f'Karman-Trefftz ({beta}, {eps}, {tau}), {panels} panels')
+    plt.plot(x, y, 'o-', markersize=1, linewidth=0.5, label=f'Karman-Trefftz ({beta}, {eps}, {tau}), {panels} panels')
     plt.axis('equal')
     plt.xlabel('x/c (%)')
     plt.ylabel('y/c (%)')
