@@ -46,7 +46,7 @@ for file_name in file_name_list:
     finally:
         (outputs_pth / 'asa2d.in').unlink(missing_ok=True)
 
-for tipo in ['panel', 'camlim', 'general_output']:
+for tipo in ['panel', 'camlim', 'general_output', 'resint_potential', 'resloc_potential', 'resint_final', 'resloc_final']:
     destino = outputs_pth / tipo
     destino.mkdir(exist_ok=True)
     for f in (outputs_pth).glob(f'{tipo}*.dat'):
